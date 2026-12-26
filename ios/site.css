@@ -59,7 +59,7 @@ footer { border-top: 1px solid var(--line); margin: 3rem 0 0; padding: 22px 0 34
   .top { padding: 18px 0 10px }
   .brand { font-size: 26px; gap: 6px }
   .brand svg { width: 27px }
-  nav { justify-content: space-between; gap: 6px; font-size: .91rem }
+  nav { justify-content: space-between; gap: 6px; font-size: clamp(.77rem, 3.8vw, .91rem) }
   .hero { display: block }
   .hero img { display: block; width: 65%; margin: -1rem 0 0 auto }
   .intro { padding: 1.7rem 0 .7rem }
