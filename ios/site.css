@@ -1,0 +1,68 @@
+:root {
+  --ink: #163b31;
+  --sub: #435c51;
+  --line: #20493830;
+  --accent: #a13e22;
+  background: #f9f2e2;
+  color: var(--ink);
+  font: 17px/1.68 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
+}
+* { box-sizing: border-box }
+.page { max-width: 1040px; margin: auto; padding: 0 clamp(16px, 5vw, 52px) }
+html[lang=en] .zh, html[lang=zh-Hans] .en { display: none }
+body, h1, h2, p { margin: 0 }
+a { color: var(--accent); text-underline-offset: .2em; overflow-wrap: anywhere }
+a:hover, summary:hover { color: #80361c; text-decoration: underline }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+.top, nav, .brand, .hero, footer, summary { display: flex; align-items: center }
+.top, .hero, footer, summary { justify-content: space-between }
+.top { padding: 24px 0 12px }
+.brand, .lang, nav a, footer a { color: var(--ink); text-decoration: none }
+.brand { gap: 9px; font: italic bold 32px Georgia, "Times New Roman", serif; letter-spacing: -.045em }
+.brand:hover { text-decoration: none }
+.lang { border: 1px solid var(--line); padding: 6px 16px; border-radius: 30px; font-size: .88rem }
+nav { gap: clamp(18px, 3vw, 36px); border-bottom: 1px solid var(--line); font-size: .96rem }
+nav a { padding: 12px 0; color: var(--sub) }
+nav [aria-current] { color: var(--accent); box-shadow: 0 2px; font-weight: 650 }
+.hero { gap: 12px; border-bottom: 1px solid var(--line); margin-bottom: 2.2rem }
+.intro { padding: 2.65rem 0 }
+.hero img { width: 46%; height: auto; align-self: flex-end }
+.kicker, section span { font: 600 .78rem ui-monospace, Menlo, monospace; letter-spacing: .1em; color: var(--accent) }
+h1, h2 { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; line-height: 1.24; text-wrap: balance }
+h1 { margin: .45rem 0 .55rem; font-size: clamp(2.1rem, 5.7vw, 3.55rem); letter-spacing: -.035em }
+h2 { font-size: 1.48rem; margin-bottom: .6rem; letter-spacing: -.015em }
+p { color: var(--sub); overflow-wrap: anywhere }
+.zh p { line-height: 1.86 }
+section { max-width: 790px; display: grid; grid-template-columns: 3rem 1fr; gap: 10px; margin: auto auto 2.15rem }
+section span { padding-top: .48rem }
+.help { display: grid; grid-template-columns: 1.7fr 1fr; gap: 6%; align-items: start }
+details { border-bottom: 1px solid var(--line) }
+summary { list-style: none; padding: 18px 0; cursor: pointer; font-weight: 600; gap: 12px; line-height: 1.48 }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; font: 22px/1 system-ui; color: var(--accent) }
+details[open] summary::after { content: "−" }
+details p { padding: 0 1rem 18px 0; font-size: .97rem }
+aside { background: #ebebd9; border-top: 3px solid #2c5645; border-radius: 2px 2px 14px 14px; padding: 1.35rem; font-size: .94rem }
+aside .email { display: inline-block; margin: .8rem 0; font-weight: 600 }
+aside p:last-child { font-size: .9rem }
+footer { border-top: 1px solid var(--line); margin: 3rem 0 0; padding: 22px 0 34px; color: var(--sub); font-size: .9rem }
+@media (max-width: 750px) {
+  .help { display: flex; flex-direction: column; gap: 28px; align-items: stretch }
+  .hero img { width: 36% }
+  .intro { padding: 2rem 0 }
+  .hero { margin-bottom: 1.7rem }
+  section { grid-template-columns: 1.65rem 1fr; gap: 6px }
+  section span { padding-top: .36rem }
+}
+@media (max-width: 520px) {
+  :root { font-size: 16px }
+  .top { padding: 18px 0 10px }
+  .brand { font-size: 26px; gap: 6px }
+  .brand svg { width: 27px }
+  nav { justify-content: space-between; gap: 6px; font-size: .91rem }
+  .hero { display: block }
+  .hero img { display: block; width: 65%; margin: -1rem 0 0 auto }
+  .intro { padding: 1.7rem 0 .7rem }
+  h1 { font-size: 2.32rem }
+  h2 { font-size: 1.33rem }
+}
