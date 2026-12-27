@@ -19,6 +19,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
 .top { padding: 24px 0 12px }
 .brand, .lang, nav a, footer a { color: var(--ink); text-decoration: none }
 .brand { gap: 9px; font: italic bold 32px Georgia, "Times New Roman", serif; letter-spacing: -.045em }
+.brand img { border-radius: 22%; height: auto }
 .brand:hover { text-decoration: none }
 .lang { border: 1px solid var(--line); padding: 6px 16px; border-radius: 30px; font-size: .88rem }
 nav { gap: clamp(18px, 3vw, 36px); border-bottom: 1px solid var(--line); font-size: .96rem }
@@ -61,7 +62,7 @@ footer { border-top: 1px solid var(--line); margin: 3rem 0 0; padding: 22px 0 34
   :root { font-size: 16px }
   .top { padding: 18px 0 10px }
   .brand { font-size: 26px; gap: 6px }
-  .brand svg { width: 27px }
+  .brand img { width: 27px }
   nav { justify-content: space-between; gap: 6px; font-size: clamp(.77rem, 3.8vw, .91rem) }
   .hero { display: block }
   .hero img { display: block; width: 65%; margin: -1rem 0 0 auto }
