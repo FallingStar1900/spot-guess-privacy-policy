@@ -27,7 +27,7 @@ nav [aria-current] { color: var(--accent); box-shadow: 0 2px; font-weight: 650 }
 .hero { gap: 12px; border-bottom: 1px solid var(--line); margin-bottom: 2.2rem }
 .intro { padding: 2.65rem 0 }
 .hero img { width: 46%; height: auto; align-self: flex-end }
-.kicker, section span { font: 600 .78rem ui-monospace, Menlo, monospace; letter-spacing: .1em; color: var(--accent) }
+.kicker, section span, summary span { font: 600 .78rem ui-monospace, Menlo, monospace; letter-spacing: .1em; color: var(--accent) }
 h1, h2 { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; line-height: 1.24; text-wrap: balance }
 h1 { margin: .45rem 0 .55rem; font-size: clamp(2.1rem, 5.7vw, 3.55rem); letter-spacing: -.035em }
 h2 { font-size: 1.48rem; margin-bottom: .6rem; letter-spacing: -.015em }
@@ -38,6 +38,9 @@ section span { padding-top: .48rem }
 .help { display: grid; grid-template-columns: 1.7fr 1fr; gap: 6%; align-items: start }
 details { border-bottom: 1px solid var(--line) }
 summary { list-style: none; padding: 18px 0; cursor: pointer; font-weight: 600; gap: 12px; line-height: 1.48 }
+article details { max-width: 790px; margin: auto }
+article summary::after { margin-left: auto }
+article summary span { min-width: 2ch }
 summary::-webkit-details-marker { display: none }
 summary::after { content: "+"; font: 22px/1 system-ui; color: var(--accent) }
 details[open] summary::after { content: "−" }
